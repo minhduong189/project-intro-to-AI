@@ -1,0 +1,12 @@
+Metadata-Version: 2.2
+Name: music_recommender
+Version: 0.1
+Summary: A music recommendation system based on emotion and lyrics similarity
+Requires-Dist: streamlit
+Requires-Dist: pandas
+Requires-Dist: scikit-learn
+Requires-Dist: joblib
+Requires-Dist: requests
+Requires-Dist: python-dotenv
+Dynamic: requires-dist
+Dynamic: summary

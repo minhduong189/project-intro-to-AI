@@ -1,0 +1,6 @@
+setup.py
+music_recommender.egg-info/PKG-INFO
+music_recommender.egg-info/SOURCES.txt
+music_recommender.egg-info/dependency_links.txt
+music_recommender.egg-info/requires.txt
+music_recommender.egg-info/top_level.txt
