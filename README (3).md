@@ -1,20 +1,20 @@
 
-# 🎵 Music Emotion-Based Recommender
+#  Music Emotion-Based Recommender
 
 Một hệ thống gợi ý bài hát dựa trên **nội dung lời bài hát** và **cảm xúc** sử dụng kỹ thuật **Xử lý ngôn ngữ tự nhiên (NLP)** và **Machine Learning**.
 
-## 🚀 Tính năng chính
+##  Tính năng chính
 
-- ✅ Gợi ý bài hát tương tự dựa trên lời bài hát (TF-IDF + Cosine Similarity/Nearest Neighbor)
-- ✅ Phân loại cảm xúc bài hát bằng mô hình Machine Learning (Logistic Regression )
-- ✅ Tích hợp Spotify API (ảnh, liên kết nghe bài)
-- ✅ Tự động phân tích cảm xúc từ lời nhập tự do hoặc từ bài hát mới
-- ✅ Giao diện Streamlit thân thiện, trực quan
-- ✅ Phân chia rõ bài gợi ý theo cảm xúc: **trùng mood** và **khác mood**
+-  Gợi ý bài hát tương tự dựa trên lời bài hát (TF-IDF + Cosine Similarity/Nearest Neighbor)
+-  Phân loại cảm xúc bài hát bằng mô hình Machine Learning (Logistic Regression )
+-  Tích hợp Spotify API (ảnh, liên kết nghe bài)
+-  Tự động phân tích cảm xúc từ lời nhập tự do hoặc từ bài hát mới
+-  Giao diện Streamlit thân thiện, trực quan
+-  Phân chia rõ bài gợi ý theo cảm xúc: **trùng mood** và **khác mood**
 
 ---
 
-## 🗂️ Cấu trúc thư mục
+##  Cấu trúc thư mục
 
 ```
 .
@@ -36,7 +36,7 @@ Một hệ thống gợi ý bài hát dựa trên **nội dung lời bài hát**
 
 ---
 
-## ⚙️ Cách chạy ứng dụng
+##  Cách chạy ứng dụng
 
 ### 1. Clone project về
 
@@ -69,7 +69,7 @@ b4 : chạy chương trình: streamlit run app/app.py hoặc python app/main.py
 
 ---
 
-## 🧠 Công nghệ sử dụng
+## Công nghệ sử dụng
 
 - **Python**, **Streamlit** (giao diện web)
 - **Scikit-learn** (TF-IDF, nearestneighbor, classification)
@@ -78,14 +78,10 @@ b4 : chạy chương trình: streamlit run app/app.py hoặc python app/main.py
 
 ---
 
-## 📌 Ghi chú
+##  Ghi chú
 
 - Dự án đã huấn luyện sẵn mô hình TF-IDF và cảm xúc, lưu tại `models/`
 - Nếu bạn muốn huấn luyện lại, chạy script `build_embedding_model.py` và `train_emotion_model.py`
 - Dự án hiện hoạt động tốt với 10.000+ bài hát tiếng Anh
 
 ---
-
-## 📬 Liên hệ
-
-HoTrieu-Hust Project
